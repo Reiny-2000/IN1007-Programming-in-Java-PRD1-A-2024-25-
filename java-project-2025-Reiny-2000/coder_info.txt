@@ -1,0 +1,17 @@
+Name: Reinhardas Girdziusas
+Email: Reinhardas.Girdziusas@city.ac.uk
+
+
+HOW TO PLAY:
+
+A - Moves the character left.
+D - Moves the character right.
+
+W / SPACE (whichever you prefer) - Moves the character up (jump)
+
+F - Super Jump (Slightly higher jump -- at the cost of needing to be somewhat stationary, and a 6 second cooldown)
+
+A / D + Shift - Dash / Long Jump (if you do it mid-air) -- Instantaneous boost in speed towards the predisposed direction, though there's a 2.5s cooldown)
+
+
+Please Enjoy!
